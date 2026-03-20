@@ -63,6 +63,7 @@ public class BookingController {
 		    }
 
 		    System.out.println("Date " + date + " available: " + isAvailable);
+			System.out.println("Date " + date + " available: " + isAvailable);
 
 		    if (!isAvailable) {
 		        messages.add("Room not available on: " + date);
